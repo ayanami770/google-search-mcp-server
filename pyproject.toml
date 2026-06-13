@@ -4,6 +4,11 @@ version = "0.1.0"
 description = "An MCP server that provides Google Search API functionality for AI assistants"
 readme = "README.md"
 requires-python = ">=3.12"
+license = { text = "Apache-2.0" }
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+]
 dependencies = [
     "gradio[mcp]>=5.29.0",
     "langchain-google-community>=2.0.7",

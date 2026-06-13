@@ -23,7 +23,7 @@ Google Search MCP サーバーは、AI アシスタントが Google 検索 API �
 1. リポジトリをクローンします：
 
 ```bash
-git clone https://github.com/yourusername/google-search-mcp-server.git
+git clone https://github.com/moritalous/google-search-mcp-server.git
 cd google-search-mcp-server
 ```
 
